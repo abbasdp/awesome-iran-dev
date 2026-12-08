@@ -172,6 +172,7 @@ Shaparak IPG integrations for ZarinPal, IDPay, Mellat, Saman, Pasargad and other
 - [Runflare](https://runflare.com) - PaaS for apps, databases and object storage.
 - [Chabokan](https://chabokan.net) - PaaS with one-click apps and databases.
 - [Abrha](https://abrha.net) - Cloud servers and infrastructure.
+- [Paasta](https://paasta.cloud) - PaaS for deploying apps from Git or Docker images, with managed databases and a CLI.
 
 ### Mirrors
 
